@@ -1,0 +1,4 @@
+############ No error detected ##############
+ SCOREBOARD SUMMARY: L0 3168 writes / 3168 reads checked, OFIFO 2592 writes / 2592 reads checked (324 8-lane pops)
+ SCOREBOARD SUMMARY: data errors L0=0 OFIFO=0, flag errors=0, writes while full=0
+ SCOREBOARD RESULT: PASS (0 errors)

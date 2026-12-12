@@ -1,0 +1,12 @@
+[SB]  lane 0: read #1 got 7 expected 1 at 86000
+[SB]  lane 1: read #1 got 5 expected f at 87000
+[SB]  lane 0: read #2 got 1 expected 7 at 87000
+[SB]  lane 0: read #3 got d expected 1 at 88000
+[SB]  lane 1: read #2 got 7 expected 5 at 88000
+[SB]  lane 2: read #1 got 2 expected 3 at 88000
+[SB]  lane 3: read #1 got d expected 7 at 89000
+[SB]  lane 2: read #2 got d expected 2 at 89000
+[SB]  lane 1: read #3 got 6 expected 7 at 89000
+[SB]  lane 0: read #4 got 5 expected d at 89000
+[SB]  lane 0: read #5 got 0 expected 5 at 90000
+[SB]  lane 1: read #4 got 7 expected 6 at 90000

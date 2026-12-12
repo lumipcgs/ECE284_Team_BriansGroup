@@ -1,0 +1,17 @@
+FIFO   lane  M9K location      data-in source           write addr (wr_ptr)  read addr (rd_ptr)
+L0     0     M9K_X110_Y56_N0   l0_in[3:0]               lane 0               lane 0
+L0     1     M9K_X110_Y48_N0   l0_in[7:4]               lane 1               lane 1
+L0     2     M9K_X110_Y45_N0   l0_in[11:8]              lane 2               lane 2
+L0     3     M9K_X94_Y53_N0    l0_in[15:12]             lane 3               lane 3
+L0     4     M9K_X110_Y47_N0   l0_in[19:16]             lane 4               lane 4
+L0     5     M9K_X110_Y50_N0   l0_in[23:20]             lane 5               lane 5
+L0     6     M9K_X110_Y54_N0   l0_in[27:24]             lane 6               lane 6
+L0     7     M9K_X110_Y49_N0   l0_in[31:28]             lane 7               lane 7
+OFIFO  0     M9K_X52_Y41_N0    array column [0]         lane 0               lane 0
+OFIFO  1     M9K_X52_Y39_N0    array column [1]         lane 1               lane 0
+OFIFO  2     M9K_X65_Y42_N0    array column [2]         lane 2               lane 0
+OFIFO  3     M9K_X65_Y41_N0    array column [3]         lane 3               lane 0
+OFIFO  4     M9K_X65_Y39_N0    array column [4]         lane 4               lane 0
+OFIFO  5     M9K_X52_Y36_N0    array column [5]         lane 5               lane 0
+OFIFO  6     M9K_X65_Y37_N0    array column [6]         lane 6               lane 0
+OFIFO  7     M9K_X65_Y38_N0    array column [7]         lane 7               lane 0

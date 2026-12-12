@@ -1,0 +1,34 @@
+[size] 1900 860
+[pos] 0 0
+[sst_width] 1
+[signals_width] 300
+[sst_expanded] 0
+[sst_vpaned_height] 1
+@28
+core_tb.clk
+core_tb.reset
+-Weight loading
+core_tb.load_q
+@24
+core_tb.n_wload
+@28
+-Array passes
+core_tb.l0_rd_q
+core_tb.execute_q
+@24
+core_tb.n_pass
+@28
+-Signed / unsigned mode, nibble shift
+core_tb.mode_q
+core_tb.shift_q
+core_tb.acc_y_q
+core_tb.acc_q
+-Partial sum (OFIFO)
+core_tb.core_instance.corelet_instance.ofifo_valid
+core_tb.ofifo_rd_q
+@22
+core_tb.core_instance.corelet_instance.ofifo_out[127:0]
+@28
+-SFU output
+@22
+core_tb.sfp_out[255:0]

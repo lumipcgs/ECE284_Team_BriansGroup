@@ -1,0 +1,18 @@
+# Part 2 flow (run inside the Part2 folder)
+python3 gen_diff.py --frames input_batch/X0.txt input_batch/X1.txt input_batch/X2.txt input_batch/X3.txt --w w_int.npy
+
+iverilog -g2012 -DDUMP -s core_tb -o sim_diff -f filelist
+vvp sim_diff | tee diff_result.log
+mv core_tb_diff.vcd differential.vcd
+
+iverilog -g2012 -DDUMP -DCONVENTIONAL -s core_tb -o sim_conv -f filelist
+vvp sim_conv | tee conv_result.log
+mv core_tb_diff.vcd conventional.vcd
+
+gtkwave -a sig.gtkw differential.vcd
+gtkwave -a sig.gtkw conventional.vcd
+
+# Notes
+# - gen_diff.py with no arguments uses random frames/weights; pass --frames and --w for the real data.
+# - The VCD is written only when compiled with -DDUMP.
+# - waveforms/*_small.vcd keep only the signals in sig.gtkw (the full VCDs are 1.0 GB / 1.7 GB).

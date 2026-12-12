@@ -1,0 +1,6 @@
+Frame  dX saturated   max|err|        MSE      SQNR(dB)   (Yi differential vs. W x Xi with 8-bit Xi)
+X1        0.00 %            0          0.00          inf
+X2        0.00 %            0          0.00          inf
+X3        0.00 %            0          0.00          inf
+dX range before saturation: -7 .. 7
+max |Y| = 14412 (needs 15 bits signed)

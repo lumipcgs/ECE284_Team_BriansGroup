@@ -1,0 +1,24 @@
+[T1] L0 fill-to-full / overflow-drop / drain: done
+[T2] OFIFO staggered-write / full / overflow-drop / aligned pop: done
+==================================================================
+ Lane       writes  reads  data_err flag_err  max_occ  ptr_wraps
+ L0    0    10035  10035        0        0       64       156
+ L0    1    10035  10035        0        0       64       156
+ L0    2    10034  10034        0        0       64       156
+ L0    3    10033  10033        0        0       64       156
+ L0    4    10033  10033        0        0       64       156
+ L0    5    10032  10032        0        0       64       156
+ L0    6    10031  10031        0        0       64       156
+ L0    7    10030  10030        0        0       64       156
+ OFIFO 0    10160  10147        0        0       64       158
+ OFIFO 1    10147  10147        0        0       64       158
+ OFIFO 2    10148  10147        0        0       64       158
+ OFIFO 3    10174  10147        0        0       64       158
+ OFIFO 4    10172  10147        0        0       64       158
+ OFIFO 5    10166  10147        0        0       64       158
+ OFIFO 6    10172  10147        0        0       64       158
+ OFIFO 7    10158  10147        0        0       64       158
+ cycles with L0 full = 5249, cycles with OFIFO full = 2735 (full condition exercised)
+ directed-check errors = 0, o_valid alignment errors = 0, scoreboard errors = 0
+ LANE TEST RESULT: PASS (0 errors)
+../common/tb_fifo_lanes.v:118: $finish called at 20371000 (1ps)

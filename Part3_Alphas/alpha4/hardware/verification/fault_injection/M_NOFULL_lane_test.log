@@ -1,0 +1,6 @@
+ OFIFO 6    10380   9850     8646      485      537       162
+ OFIFO 7    10315   9850     9367      328      478       161
+ cycles with L0 full = 657, cycles with OFIFO full = 1508 (full condition exercised)
+ directed-check errors = 2, o_valid alignment errors = 0, scoreboard errors = 150015
+ LANE TEST RESULT: FAIL
+../common/tb_fifo_lanes.v:118: $finish called at 20371000 (1ps)

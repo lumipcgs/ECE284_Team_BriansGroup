@@ -1,0 +1,6 @@
+mutant | core_tb golden check | scoreboard (real data) | lane test
+NONE | golden: No error detected, 0 output-map errors | SB=PASS (data errors L0=0 OFIFO=0, flag errors=0, writes while full=0) | LANE=PASS ( directed-check errors = 0, o_valid alignment errors = 0, scoreboard errors = 0)
+M_ADDR_OFF | golden: 244 psum errors, 32 output-map errors | SB=FAIL (data errors L0=1215 OFIFO=1291, flag errors=0, writes while full=0) | LANE=FAIL ( directed-check errors = 0, o_valid alignment errors = 0, scoreboard errors = 156402)
+M_STUCK | golden: 144 psum errors, 32 output-map errors | SB=FAIL (data errors L0=738 OFIFO=0, flag errors=0, writes while full=0) | LANE=FAIL ( directed-check errors = 0, o_valid alignment errors = 0, scoreboard errors = 81274)
+M_SHARE | golden: 135 psum errors, 32 output-map errors | SB=FAIL (data errors L0=200 OFIFO=0, flag errors=0, writes while full=0) | LANE=FAIL ( directed-check errors = 0, o_valid alignment errors = 0, scoreboard errors = 9360)
+M_NOFULL | golden: No error detected, 0 output-map errors | SB=PASS (data errors L0=0 OFIFO=0, flag errors=0, writes while full=0) | LANE=FAIL ( directed-check errors = 2, o_valid alignment errors = 0, scoreboard errors = 150015)

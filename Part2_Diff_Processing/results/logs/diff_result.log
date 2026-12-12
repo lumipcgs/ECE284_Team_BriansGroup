@@ -1,0 +1,7 @@
+############ Differential method ##############
+output pixels matched: 1024 / 1024
+array passes: 45, weight loads: 9
+cycles: array (weight load + passes) 51057, total (incl. activation load and SFU) 74186
+############ No error detected ##############
+########### Project Completed !! ############
+./core_tb_diff.v:455: $finish called at 74219000 (1ps)

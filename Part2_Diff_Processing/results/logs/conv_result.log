@@ -1,0 +1,7 @@
+############ Conventional method ##############
+output pixels matched: 1024 / 1024
+array passes: 72, weight loads: 36
+cycles: array (weight load + passes) 82944, total (incl. activation load and SFU) 113192
+############ No error detected ##############
+########### Project Completed !! ############
+./core_tb_diff.v:455: $finish called at 113225000 (1ps)
